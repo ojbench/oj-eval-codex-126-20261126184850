@@ -37,3 +37,12 @@ for pressure measurements.
 The supplied submission client was missing its `submit_code` implementation;
 the repaired method uses the existing problem submission endpoint and records
 the returned submission ID.
+
+# Judge result
+
+- Submission: 879629 (first attempt)
+- Result: Accepted, 100/100
+- Basic: 50/50; Pressure: 50/50
+- All five test points reported a compression length ratio of 1.00.
+- Reported total time: 483 ms; peak memory: 170,614,784 bytes.
+- Local supplied pressure runs completed in 0.469, 0.388, and 0.168 seconds.
